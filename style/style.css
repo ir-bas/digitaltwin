@@ -646,7 +646,6 @@ ol li a[href$=".pdf"]::before{
 /* ===== Repository (Data / Results / Visualization) cards ===== */
 .repo-intro{
   color: var(--muted);
-  max-width: 70ch;
 }
 
 .repo-grid{
@@ -845,4 +844,31 @@ ol li a[href$=".pdf"]::before{
 .press-section-title{
   margin: 0 0 4px;
   color: var(--text);
+}
+
+/* Embedded Google Drive folder browser */
+.drive-embed{
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  margin: 16px 0 32px;
+  background: var(--card);
+}
+
+.drive-embed iframe{
+  width: 100%;
+  height: 480px;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 600px){
+  .drive-embed iframe{
+    height: 400px;
+  }
+}
+
+.repo-card-single{
+  max-width: 420px;
+  margin: 0 0 28px;
 }
