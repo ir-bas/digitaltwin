@@ -81,6 +81,72 @@
     </tbody>
   </table>
 
+  <h5 class="press-section-title">File naming convention</h5>
+  <p class="repo-intro">Files follow the template: <code>[TYPE][NUMBER]_[DATATYPE]_[HHMM].txt</code></p>
+
+  <table class="repo-stats-table">
+    <caption>Filename components</caption>
+    <thead>
+    <tr>
+      <th>Component</th>
+      <th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>TYPE</td>
+      <td>Disease type — see the code table below</td>
+    </tr>
+    <tr>
+      <td>NUMBER</td>
+      <td>Sequential file number — used to distinguish between files</td>
+    </tr>
+    <tr>
+      <td>DATATYPE</td>
+      <td>Type of data contained in the file (e.g. RR intervals, ECG, etc.)</td>
+    </tr>
+    <tr>
+      <td>HHMM</td>
+      <td>Length of the data in the file, in hours and minutes</td>
+    </tr>
+    </tbody>
+  </table>
+
+  <table class="repo-stats-table">
+    <caption>TYPE codes</caption>
+    <thead>
+    <tr>
+      <th>Code</th>
+      <th>Disease type</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>CTRL</td>
+      <td>Control group</td>
+    </tr>
+    <tr>
+      <td>ARRH</td>
+      <td>Arrhythmia</td>
+    </tr>
+    <tr>
+      <td>SYNC</td>
+      <td>Syncope</td>
+    </tr>
+    <tr>
+      <td>ISCH</td>
+      <td>Ischemia</td>
+    </tr>
+    <tr>
+      <td>HFAIL</td>
+      <td>Heart failure</td>
+    </tr>
+    <tr>
+      <td>NDIA</td>
+      <td>No current diagnosis</td>
+    </tr>
+    </tbody>
+  </table>
 
   <h5 class="press-section-title">Files — MEDIUM (20 – 60 min)</h5>
   <p class="repo-intro">649 segments with duration between 20 minutes and 1 hour.</p>
