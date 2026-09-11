@@ -916,3 +916,26 @@ ol li a[href$=".pdf"]::before{
   width: auto;
   margin: 0 0 28px;
 }
+
+/* Individual event write-ups with a photo */
+.event-entry{
+  margin: 0 0 32px;
+}
+
+.event-entry h4{
+  margin: 0 0 8px;
+  color: var(--text);
+}
+
+.event-entry .repo-intro{
+  margin: 0 0 14px;
+}
+
+.event-photo{
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.10);
+}
