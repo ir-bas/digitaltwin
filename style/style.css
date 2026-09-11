@@ -63,11 +63,25 @@ header .container{
 }
 
 /* Logo */
+.logo-row{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  width: 100%;
+}
+
 .logo{
   width: 500px;      /* desktop target size */
   max-width: 100%;
   height: auto;
-  margin: 0 auto;
+}
+
+.logo-secondary{
+  height: 97px;       /* matches rendered height of .logo at 500px width */
+  width: auto;
+  max-width: 100%;
 }
 
 /* Heading */
@@ -120,10 +134,11 @@ nav .container{
 nav a{
   color: #fff;
   text-decoration: none;
-  padding: 10px 14px;
+  padding: 8px 10px;
   display: inline-block;
   border-radius: 999px;
   transition: background-color .2s ease, color .2s ease;
+  font-size: 15px;
 
   /*  ако някой текст стане дълъг */
   overflow-wrap: anywhere;
@@ -300,6 +315,20 @@ footer{
   margin: 18px auto 0;
 }
 
+.logo-badge{
+  display: inline-block;
+  background: #fff;
+  border-radius: 16px;
+  padding: 12px 22px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+}
+
+.logo-badge-img{
+  display: block;
+  width: min(200px, 60vw);
+  height: auto;
+}
+
 footer .copyright{
   text-align: center;
 }
@@ -422,6 +451,10 @@ ol li a[href$=".pdf"]::before{
   .logo{
     width: 90%;
     max-width: 320px;
+  }
+
+  .logo-secondary{
+    height: 62px;
   }
 
   .heading{
@@ -549,9 +582,10 @@ ol li a[href$=".pdf"]::before{
 /* Toggle text */
 .dropdown-toggle {
   cursor: pointer;
-  padding: 10px 14px;
+  padding: 8px 10px;
   display: inline-block;
   border-radius: 999px;
+  font-size: 15px;
   transition: background-color .2s ease, color .2s ease;
 }
 

@@ -43,6 +43,7 @@
       </div>
       <a href="engpublications.html">Publications</a>
       <a href="engevents.html">Events</a>
+      <a href="engGallery.html">Gallery</a>
       <a href="engscientificTeam.html">Team</a>
       <a href="engcontacts.html">Contact us</a>
     </div>
@@ -52,81 +53,87 @@
 <div class="container">
   <h3>Visualization</h3>
   <p class="repo-intro">This section will present interactive visualizations and charts related to the project results — from individual HRV indicators to summary dashboards and digital twin models.</p>
-<!--  <div class="repo-grid">-->
-<!--    <div class="repo-card">-->
-<!--      <div class="repo-card-icon">📉</div>-->
-<!--      <h5>HRV parameter charts</h5>-->
-<!--      <p class="repo-desc">Interactive charts visualizing the dynamics of HRV parameters over time.</p>-->
-<!--      <span class="repo-status">Coming soon</span>-->
-<!--      <span class="repo-btn is-disabled">Not yet available</span>-->
-<!--    </div>-->
-<!--    <div class="repo-card">-->
-<!--      <div class="repo-card-icon">🖥️</div>-->
-<!--      <h5>Dashboard visualizations</h5>-->
-<!--      <p class="repo-desc">Summary dashboards for reviewing analysis results in real time.</p>-->
-<!--      <span class="repo-status">Coming soon</span>-->
-<!--      <span class="repo-btn is-disabled">Not yet available</span>-->
-<!--    </div>-->
-<!--    <div class="repo-card">-->
-<!--      <div class="repo-card-icon">🧊</div>-->
-<!--      <h5>3D digital twin models</h5>-->
-<!--      <p class="repo-desc">Visualizations of the personalized digital twin and its behavior across different states.</p>-->
-<!--      <span class="repo-status">Coming soon</span>-->
-<!--      <span class="repo-btn is-disabled">Not yet available</span>-->
-<!--    </div>-->
-<!--  </div>-->
-<!--</div>-->
+  <!--  <div class="repo-grid">-->
+  <!--    <div class="repo-card">-->
+  <!--      <div class="repo-card-icon">📉</div>-->
+  <!--      <h5>HRV parameter charts</h5>-->
+  <!--      <p class="repo-desc">Interactive charts visualizing the dynamics of HRV parameters over time.</p>-->
+  <!--      <span class="repo-status">Coming soon</span>-->
+  <!--      <span class="repo-btn is-disabled">Not yet available</span>-->
+  <!--    </div>-->
+  <!--    <div class="repo-card">-->
+  <!--      <div class="repo-card-icon">🖥️</div>-->
+  <!--      <h5>Dashboard visualizations</h5>-->
+  <!--      <p class="repo-desc">Summary dashboards for reviewing analysis results in real time.</p>-->
+  <!--      <span class="repo-status">Coming soon</span>-->
+  <!--      <span class="repo-btn is-disabled">Not yet available</span>-->
+  <!--    </div>-->
+  <!--    <div class="repo-card">-->
+  <!--      <div class="repo-card-icon">🧊</div>-->
+  <!--      <h5>3D digital twin models</h5>-->
+  <!--      <p class="repo-desc">Visualizations of the personalized digital twin and its behavior across different states.</p>-->
+  <!--      <span class="repo-status">Coming soon</span>-->
+  <!--      <span class="repo-btn is-disabled">Not yet available</span>-->
+  <!--    </div>-->
+  <!--  </div>-->
+  </div>--
 
-<footer>
-  <div class="container">
-    <div class="footer-content">
-      <div class="footer-section">
-        <p>Research on AI-based methods for modeling, analyzing and forecasting biomedical time series by applying a digital twin concept</p>
-        <p>Contract to the Bulgarian National Science Fund:</p>
-        <p>КП-06-Н97/12 from 10.12.2025</p>
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <p>Research on AI-based methods for modeling, analyzing and forecasting biomedical time series by applying a digital twin concept</p>
+          <p>Contract to the Bulgarian National Science Fund:</p>
+          <p>КП-06-Н97/12 from 10.12.2025</p>
+        </div>
+
+        <div class="footer-section">
+          <div class="logo-badge">
+            <img class="logo-badge-img" src="img/hrv-dtwin-logo-transparent.png" alt="HRV-DTwin Logo">
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <img class="logoFooter" src="img/footer_eng.png" alt="Institute of Robotics Logo">
+        </div>
       </div>
 
-      <div class="footer-section">
-        <img class="logoFooter" src="img/footer_eng.png" alt="Institute of Robotics Logo">
+      <br><br><br>
+
+      <div class="copyright">
+        <p>© The published materials are subject to copyright.</p>
       </div>
     </div>
+  </footer>
 
-    <br><br><br>
+  <script>
+    const btn = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
 
-    <div class="copyright">
-      <p>© The published materials are subject to copyright.</p>
-    </div>
-  </div>
-</footer>
-
-<script>
-  const btn = document.getElementById('navToggle');
-  const links = document.getElementById('navLinks');
-
-  btn.addEventListener('click', () => {
-    const isOpen = links.classList.toggle('is-open');
-    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-  });
-</script>
-
-<script>
-  function toggleDropdown(el) {
-    const menu = el.nextElementSibling;
-    const isOpen = menu.classList.toggle('is-open');
-    el.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-  }
-
-  // затваряне при клик извън менюто
-  document.addEventListener('click', (e) => {
-    document.querySelectorAll('.dropdown-menu.is-open').forEach((menu) => {
-      const item = menu.closest('.nav-item');
-      if (item && !item.contains(e.target)) {
-        menu.classList.remove('is-open');
-        const toggle = item.querySelector('.dropdown-toggle');
-        if (toggle) toggle.setAttribute('aria-expanded', 'false');
-      }
+    btn.addEventListener('click', () => {
+      const isOpen = links.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
-  });
-</script>
+  </script>
+
+  <script>
+    function toggleDropdown(el) {
+      const menu = el.nextElementSibling;
+      const isOpen = menu.classList.toggle('is-open');
+      el.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+
+    // затваряне при клик извън менюто
+    document.addEventListener('click', (e) => {
+      document.querySelectorAll('.dropdown-menu.is-open').forEach((menu) => {
+        const item = menu.closest('.nav-item');
+        if (item && !item.contains(e.target)) {
+          menu.classList.remove('is-open');
+          const toggle = item.querySelector('.dropdown-toggle');
+          if (toggle) toggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+  </script>
 </body>
 </html>
